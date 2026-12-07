@@ -17,8 +17,8 @@ import streamlit as st
 # ============================================
 
 st.set_page_config(
-    page_title="MessageGuard AI",
-    page_icon="🛡️",
+    page_title="Drade S.P.D",
+    page_icon="🔒",
     layout="centered"
 )
 
@@ -233,7 +233,7 @@ sample_messages = {
 # 11. APPLICATION HEADER
 # ============================================
 
-st.title("🛡️ MessageGuard AI")
+st.title("🔒Drade S.P.D")
 
 st.subheader(
     "Intelligent SMS Spam Detection System"
@@ -241,9 +241,7 @@ st.subheader(
 
 st.write(
     """
-    MessageGuard AI uses Natural Language Processing
-    and Machine Learning to identify potentially
-    unwanted or suspicious SMS messages.
+    Drade S.P.D detects spam calls,notification,apps and other application.
     """
 )
 
@@ -323,7 +321,7 @@ if analyze_button:
             if prediction == "spam":
 
                 st.error(
-                    "🚨 Potential SPAM Message"
+                    "Potential SPAM Message Detected"
                 )
 
                 st.write(
@@ -339,14 +337,12 @@ if analyze_button:
             else:
 
                 st.success(
-                    "✅ HAM — Likely Legitimate Message"
+                    "HAM — Likely Legitimate Message"
                 )
 
                 st.write(
                     """
-                    The model classified this message as
-                    likely legitimate based on the patterns
-                    it learned during training.
+                    This is likely a legitmate message.
                     """
                 )
 
@@ -398,16 +394,8 @@ if analyze_button:
                 """
                 **Important safety notice**
 
-                This application provides a machine-learning
-                prediction, not a guarantee.
-
-                A message classified as HAM may still be
-                fraudulent, and a message classified as SPAM
-                may sometimes be legitimate.
-
-                MessageGuard AI does not open links, verify
-                website reputation, or guarantee that a
-                message is safe.
+                It is not verified but it uses historical data
+                to check the spams.
                 """
             )
 
@@ -429,7 +417,7 @@ if analyze_button:
 st.divider()
 
 st.caption(
-    "MessageGuard AI | NLP and Machine Learning"
+    "Drade NLP Machine "
 )
 
 st.caption(
